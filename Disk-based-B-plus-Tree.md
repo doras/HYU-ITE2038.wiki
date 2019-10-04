@@ -154,7 +154,7 @@ __delete()__ 함수 호출
     - `void file_write_page(pagenum_t pagenum, const page_t* src)` : Write an in-memory page(src) to the on-disk page.  
 - 4 kinds of pages
     - `Header Page` : Free page number[0-7], Root page number[8-15], Number of pages[16-23]
-    - `Free Page` : Next free page Numbe[0-7]
+    - `Free Page` : Next free page Number[0-7]
     - `Leaf Page` : Page Header[0-15], Right Sibling Page Number[120-127],  31 records
     - `Internal Page` : Page Header[0-15], One more page number[120-127], 248 key-page_number pairs
     - Page Header : Parent page Number[0-7], Is Leaf[8-11], Number of keys[12-15]
