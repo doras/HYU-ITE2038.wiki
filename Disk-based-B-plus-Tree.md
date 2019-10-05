@@ -181,11 +181,11 @@ __delete()__ 함수 호출
         - open command로 열어놓은 data file을 닫는 command.
 
 - To reduce heavy disk I/O, resulting in performance degradation
-    - `Delayed Merge` : Do not merge a page until all keys in the page have deleted.
+    - [ ] `Delayed Merge` : Do not merge a page until all keys in the page have deleted.
+    - [ ] Save the information of header page.
 
-- Useful C Library Function
-    - `lseek`
-    - `read`
-    - `write`
-    - `pread`
-    - `pwrite`
+- Useful System Call Function
+    - `int open(const char *pathname, int flags);`
+    - `int close(int fd);`
+    - `ssize_t pread(int fd, void *buf, size_t count, off_t offset);`
+    - `ssize_t pwrite(int fd, const void *buf, size_t count, off_t offset);`
