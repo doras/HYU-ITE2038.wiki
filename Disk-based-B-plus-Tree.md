@@ -182,10 +182,17 @@ __delete()__ 함수 호출
 
 - To reduce heavy disk I/O, resulting in performance degradation
     - [ ] `Delayed Merge` : Do not merge a page until all keys in the page have deleted.
-    - [ ] Save the information of header page.
 
 - Useful System Call Function
     - `int open(const char *pathname, int flags);`
     - `int close(int fd);`
     - `ssize_t pread(int fd, void *buf, size_t count, off_t offset);`
     - `ssize_t pwrite(int fd, const void *buf, size_t count, off_t offset);`
+
+
+# 4. Real implementation of Disk-based B+ Tree
+
+- [x] Page number: Implemented as offset of that page from the beginning of file.
+    - Header page has page number, 0. This looks invalid page number.   
+      But, since header page is never pointed by any other page, it doesn't matter.
+- [ ] Save the information of header page.
