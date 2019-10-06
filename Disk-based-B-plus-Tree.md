@@ -192,7 +192,12 @@ __delete()__ 함수 호출
 
 # 4. Real implementation of Disk-based B+ Tree
 
-- [x] Page number: Implemented as offset of that page from the beginning of file.
+- [x] Page number
+    - Implemented as offset of that page from the beginning of file.
     - Header page has page number, 0. This looks invalid page number.   
       But, since header page is never pointed by any other page, it doesn't matter.
+- [x] In-memory page structure
+    - Implemented as union of 4 kinds of pages (4096 Byte).
+    - Additional field
+        - enumeration type value for marking what kind of pages it is.
 - [ ] Save the information of header page.
