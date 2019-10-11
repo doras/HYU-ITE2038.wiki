@@ -201,3 +201,4 @@ __delete()__ 함수 호출
     - Additional field
         - enumeration type value for marking what kind of pages it is.
 - [ ] Save the information of header page.
+- [x] Read or Write header page only in db_command function
